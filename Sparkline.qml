@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // Right-anchored history graph: an area fill under a stroked line, drawn on a
 // fixed time base so samples scroll in from the right edge instead of
@@ -25,8 +26,8 @@ Canvas {
   // not against values.length, so early samples do not stretch to fill.
   property int capacity: 60
 
-  property color stroke: Color.foreground
-  property color stroke2: Color.foreground
+  property color stroke: Commons.Color.foreground
+  property color stroke2: Commons.Color.foreground
   property real lineWidth: Math.max(1, Math.round(Style.spaceReal(1.5)))
   property real fillAlpha: 0.13
   property real fillAlpha2: 0.0

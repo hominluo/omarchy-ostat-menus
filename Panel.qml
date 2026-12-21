@@ -4,6 +4,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -57,8 +58,8 @@ Panel {
     return card && gpuRings[card.id] ? gpuRings[card.id] : []
   }
 
-  readonly property color foreground: bar ? bar.foreground : Color.foreground
-  readonly property color urgent: bar ? bar.urgent : Color.urgent
+  readonly property color foreground: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color urgent: bar ? bar.urgent : Commons.Color.urgent
   readonly property color dim: Qt.darker(foreground, 1.55)
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
   readonly property bool vertical: bar ? bar.vertical : false
@@ -1282,8 +1283,8 @@ Panel {
       anchors.fill: parent
       radius: Style.cornerRadius
       color: parent.selected
-        ? Style.selectedFillFor(root.foreground, Color.accent)
-        : (tabMouse.containsMouse ? Style.hoverFillFor(root.foreground, Color.accent) : "transparent")
+        ? Style.selectedFillFor(root.foreground, Commons.Color.accent)
+        : (tabMouse.containsMouse ? Style.hoverFillFor(root.foreground, Commons.Color.accent) : "transparent")
 
       Behavior on color { ColorAnimation { duration: 80 } }
     }

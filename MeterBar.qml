@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // Horizontal usage bar. A single `value` covers the common case; `segments`
 // stacks proportional parts in one track, which is how the memory row shows
@@ -12,8 +13,8 @@ Item {
   // [{ fraction: 0..1, alpha: 0..1 }], drawn left to right in order.
   property var segments: []
 
-  property color foreground: Color.foreground
-  property color warnColor: Color.urgent
+  property color foreground: Commons.Color.foreground
+  property color warnColor: Commons.Color.urgent
   // 0..1, blends the fill toward warnColor. Callers pass Model.severity().
   property real severity: 0
   property real trackAlpha: 0.10

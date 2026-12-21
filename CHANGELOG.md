@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 — 2026-12-20
+
+- Qt 6.12 (Omarchy 4.5 and later) has a `Color` type of its own that can hide
+  the shell's palette. The plugin now names the palette as `Commons.Color`.
+
 ## 1.2.0 — 2026-11-01
 
 Every GPU the machine has, not just the one the panel happened to notice.
